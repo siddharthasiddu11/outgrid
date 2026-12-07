@@ -7,7 +7,10 @@ const DashboardPage = async () => {
     redirect("/sign-in");
   }
 
-  return <div>Dashboard</div>;
+  return <div>
+    <h1>Welcome, {user.name ?? user.email}</h1>
+    <p>{user.id}</p>
+  </div>;
 };
 
 export default DashboardPage;
